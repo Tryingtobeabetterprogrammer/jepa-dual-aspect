@@ -1,0 +1,42 @@
+{
+  "scale": "small",
+  "seed": 42,
+  "device": "cpu",
+  "epochs": 1,
+  "samples_per_epoch": 1,
+  "encoder_config": {
+    "input_dim": 39,
+    "hidden_dim": 32,
+    "num_layers": 2,
+    "num_heads": 2,
+    "dropout": 0.1,
+    "use_residual": true,
+    "use_layer_norm": true,
+    "ema_tau": 0.996
+  },
+  "predictor_config": {
+    "latent_dim": 264,
+    "hidden_dim": 128,
+    "num_layers": 2,
+    "dropout": 0.1,
+    "use_layer_norm": true
+  },
+  "training_config": {
+    "epochs": 1,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "samples_per_epoch": 1,
+    "val_frequency": 1,
+    "ema_tau": 0.996,
+    "grad_clip_norm": 1.0,
+    "device": "cpu",
+    "seed": 42,
+    "checkpoint_dir": "C:\\vs_nigga\\Dual-Aspect-Graph-JEPA\\kaggle_working\\dual_aspect_graph_jepa_results\\20261128_131754_27536\\checkpoints",
+    "save_every_epochs": 1,
+    "log_dir": "C:\\vs_nigga\\Dual-Aspect-Graph-JEPA\\kaggle_working\\dual_aspect_graph_jepa_results\\20261128_131754_27536\\logs",
+    "log_to_console": true,
+    "fail_on_non_finite_loss": true
+  },
+  "scheduler": "not implemented in project trainer",
+  "early_stopping": "not implemented in project trainer"
+}

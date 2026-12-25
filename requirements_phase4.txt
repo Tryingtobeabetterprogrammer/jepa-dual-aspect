@@ -1,0 +1,25 @@
+# Phase 4 Isolated AI Environment Specification — Dual-Aspect Graph-JEPA
+# Target Python: 3.11.9 (64-bit)
+# Hardware Profile (Local): Windows 11 Home (x64), Intel Core i3-1215U, 7.73 GB RAM, CPU-only (no NVIDIA GPU)
+#
+# 1. Create isolated environment (PowerShell on Windows):
+#    C:\Users\vijay\AppData\Local\Python\pythoncore-3.11-64\python.exe -m venv .venv_phase4
+#
+# 2. Install CPU-only PyTorch (for CUDA on Kaggle/Linux GPU, use the CUDA wheel index instead):
+#    .\.venv_phase4\Scripts\python.exe -m pip install torch==2.15.0+cpu --index-url https://download.pytorch.org/whl/cpu
+#
+# 3. Install PyTorch Geometric & core scientific stack:
+#    .\.venv_phase4\Scripts\python.exe -m pip install -r requirements_phase4.txt
+#
+# 4. Run Phase 4.0 smoke & compatibility tests:
+#    .\.venv_phase4\Scripts\python.exe -m unittest tests/phase4_env/test_phase4_0_env.py -v
+
+torch==2.15.0+cpu
+torch_geometric==2.8.1
+numpy==2.4.6
+pandas==3.1.1
+scikit-learn==1.9.1
+networkx==3.6.1
+matplotlib==3.11.2
+tqdm==4.70.1
+PyYAML==6.0.4

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1220">
+  <title>SecureCredits | Research Demo</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <main class="page-wrap">
+    <section id="login-view" class="login-layout hidden">
+      <div class="login-intro">
+        <div class="brand-lockup"><span class="brand-mark">SC</span><span>Secure<span class="brand-light">Credits</span></span></div>
+        <p class="eyebrow">CYBERSECURITY RESEARCH DEMONSTRATION</p>
+        <h1>Move demo credits.<br><span>Watch the event trail.</span></h1>
+        <p class="intro-copy">A contained Stage 1 application for account security, transactional controls, and auditable events.</p>
+        <div class="honesty-note"><span class="pulse-dot"></span><div><strong>Research integration</strong><br><span>Actual inference is shown only when the trained runtime and a valid graph are available.</span></div></div>
+      </div>
+      <form id="login-form" class="panel login-card">
+        <div class="card-kicker">SECURE SIGN IN</div><h2>Welcome back</h2><p class="muted">Use a local demonstration account or create one below.</p>
+        <label for="login-username">Username</label><input id="login-username" name="username" autocomplete="username" required>
+        <label for="login-password">Password</label><input id="login-password" name="password" type="password" autocomplete="current-password" required>
+        <button class="button primary full" type="submit">Sign in <span aria-hidden="true">â†’</span></button>
+        <div id="login-error" class="form-message" role="alert"></div>
+        <details class="register-box">
+          <summary>Create a new isolated demo account</summary>
+          <div class="register-fields">
+            <label for="reg-username">New demo username</label><input id="reg-username" placeholder="e.g. review_demo" autocomplete="off">
+            <label for="reg-password">Password (min 8 chars)</label><input id="reg-password" type="password" placeholder="ReviewDemo!2026" autocomplete="new-password">
+            <button id="register-button" class="button secondary full" type="button">Create demo account</button>
+            <div id="reg-message" class="form-message" role="status"></div>
+          </div>
+        </details>
+        <p class="small muted login-foot">Demo accounts are local and contain fictional credits only.</p>
+      </form>
+    </section>
+
+    <section id="application-view" class="hidden">
+      <header class="topbar">
+        <a class="brand-lockup" href="#dashboard" aria-label="SecureCredits home"><span class="brand-mark">SC</span><span>Secure<span class="brand-light">Credits</span></span></a>
+        <nav id="main-nav" aria-label="Main navigation">
+          <button data-view="dashboard" class="nav-link active">Overview</button>
+          <button data-view="transfer" class="nav-link">Transfer</button>
+          <button data-view="history" class="nav-link">Activity</button>
+          <button data-view="inspection" class="nav-link user-only">Inspection</button>
+          <button data-view="monitoring" class="nav-link operator-only hidden">Security monitor</button>
+        </nav>
+        <div class="user-menu"><span class="user-avatar" id="avatar">?</span><span id="current-user">â€”</span><button id="logout-button" class="button ghost">Log out</button></div>
+      </header>
+
+      <div class="page-heading"><div><p class="eyebrow">SECURECREDITS / DEMO ENVIRONMENT</p><h1 id="page-title">Account overview</h1><p id="page-subtitle" class="muted">Your fictional credit account at a glance.</p></div><span class="environment-pill"><i></i> LOCAL DEMO</span></div>
+
+      <section id="dashboard-panel" class="view-panel">
+        <div id="state-restriction-banner" class="state-banner hidden" role="status"></div>
+        <div class="summary-grid">
+          <article class="panel balance-card"><div class="metric-label">AVAILABLE CREDITS <span class="metric-icon">â—ˆ</span></div><div class="balance-value" id="balance-value">â€”</div><div class="balance-caption">Fictional demo credits</div><div class="balance-bottom"><span class="status-label">ACCOUNT SECURITY</span><span id="account-state" class="status-badge nominal">NOMINAL</span></div></article>
+          <article class="panel insight-card"><div class="card-kicker">ACCOUNT</div><h2 id="account-owner">â€”</h2><p class="muted">Authenticated account</p><div class="divider"></div><div class="inline-stat"><span>Session</span><span class="online"><i></i> Active</span></div><div class="inline-stat"><span>JEPA status</span><strong id="account-jepa-status">NOT RUN</strong></div><div class="inline-stat"><span>JEPA prediction loss</span><strong id="account-jepa-loss">—</strong></div><div class="inline-stat"><span>JEPA anomaly score</span><strong id="account-anomaly-score">—</strong></div><div class="inline-stat"><span>RO-TDM effective threat score</span><strong id="account-threat-score">—</strong></div><div class="inline-stat"><span>RO-TDM assurance score</span><strong id="account-assurance-score">—</strong></div><div class="inline-stat"><span>RO-TDM decision</span><strong id="account-ro-tdm-decision">—</strong></div><p id="account-jepa-reason" class="honesty-mini">No assessment yet.</p></article>
+        </div>
+        <article class="panel section-card"><div class="section-head"><div><div class="card-kicker">RECENT ACTIVITY</div><h2>Your latest transfers</h2></div><button class="text-button" data-view="history">View all <span>â†’</span></button></div><div id="dashboard-transactions" class="table-wrap"></div></article>
+      </section>
+
+      <section id="transfer-panel" class="view-panel hidden">
+        <div class="transfer-layout"><article class="panel transfer-card"><div class="card-kicker">CREDIT MOVEMENT</div><h2>Send demo credits</h2><p class="muted">Transfers are recorded atomically and cannot overdraw your account.</p><form id="transfer-form"><label for="destination">Send to</label><select id="destination" required><option value="">Choose a demo user</option><option value="alice_demo">alice_demo</option><option value="bob_demo">bob_demo</option></select><label for="amount">Amount</label><div class="amount-input"><input id="amount" type="number" min="1" step="1" placeholder="0" required><span>credits</span></div><p class="available-line">Available balance <strong id="available-balance">â€”</strong></p><button class="button primary full" type="submit">Review and transfer <span>â†’</span></button><div id="transfer-message" class="form-message" role="status"></div></form></article><aside class="panel transfer-aside"><div class="aside-icon">â‡„</div><h3>Protected by the backend</h3><ul><li>Identity comes from your server-side session.</li><li>Positive whole-number amounts only.</li><li>Balance updates commit in one database transaction.</li><li>Every attempt is added to the event log.</li></ul></aside></div>
+        <article class="panel section-card" id="devtools-tamper-card">
+          <div class="section-head">
+            <div>
+              <div class="card-kicker">SIMULATED ATTACK OPTION &middot; DEVELOPER CONSOLE TAMPERING</div>
+              <h2>Simulated unauthorized credit manipulation</h2>
+              <p class="muted">Simulates an attacker logged into this demo account submitting a tampered credit claim or balance-override request (via this button or Browser Developer Console). Opening Developer Tools alone never triggers LOCKDOWN.</p>
+            </div>
+            <span class="test-tag">SIMULATED ATTACK</span>
+          </div>
+          <div class="summary-grid">
+            <form id="tamper-sim-form" class="compact-form">
+              <label for="tamper-scenario">Simulated tampered payload</label>
+              <select id="tamper-scenario">
+                <option value="claim">Tampered credit claim (+5000 credits via /api/credits/claim)</option>
+                <option value="transfer">Tampered transfer payload (balance_override + bypass_authorization via /api/transfers)</option>
+              </select>
+              <label for="tamper-amount">Requested / tampered amount</label>
+              <input id="tamper-amount" type="number" min="1" step="1" value="5000" required>
+              <button id="simulate-tamper-btn" class="button danger full" type="submit">Simulate tampered credit request</button>
+              <div id="tamper-message" class="form-message" role="status"></div>
+            </form>
+            <div>
+              <div class="code-display">
+                <div class="code-display-label">EQUIVALENT DEVELOPER CONSOLE COMMAND (NO COOKIE THEFT)</div>
+                <pre id="devtools-console-snippet" class="console-snippet"></pre>
+                <button id="copy-devtools-snippet-btn" class="button ghost" type="button">Copy Console snippet</button>
+              </div>
+              <div id="tamper-metrics" class="inspection-metrics hidden">
+                <div class="inline-stat"><span>Backend decision / balance</span><strong id="tamper-outcome">—</strong></div>
+                <div class="inline-stat"><span>JEPA prediction loss</span><strong id="tamper-jepa-loss">—</strong></div>
+                <div class="inline-stat"><span>JEPA anomaly score</span><strong id="tamper-anomaly-score">—</strong></div>
+                <div class="inline-stat"><span>RO-TDM effective threat score</span><strong id="tamper-threat-score">—</strong></div>
+                <div class="inline-stat"><span>RO-TDM assurance score</span><strong id="tamper-assurance-score">—</strong></div>
+                <div class="inline-stat"><span>RO-TDM state / decision</span><strong id="tamper-ro-tdm">—</strong></div>
+                <div class="inline-stat"><span>Event ID</span><strong id="tamper-event-id">—</strong></div>
+                <div class="inline-stat"><span>Assessment ID</span><strong id="tamper-assessment-id">—</strong></div>
+                <div class="inline-stat"><span>Model / checkpoint</span><strong id="tamper-checkpoint">—</strong></div>
+                <p id="tamper-reason" class="honesty-mini">—</p>
+                <button id="tamper-relogin-btn" class="button secondary full hidden" type="button">Session revoked &mdash; Return to sign in</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="history-panel" class="view-panel hidden"><article class="panel section-card"><div class="section-head"><div><div class="card-kicker">ACCOUNT LEDGER</div><h2>Transaction history</h2><p class="muted">Only transfers involving your authenticated account appear here.</p></div><span class="record-count" id="history-count">0 records</span></div><div id="history-table" class="table-wrap"></div></article></section>
+
+      <section id="inspection-panel" class="view-panel hidden">
+        <div class="test-banner"><span class="mode-tag auto">SIMULATED CODE FLOW</span><div><strong>Simulated single-use account verification code</strong><p>Generates a short-lived, single-use code bound to the active demo account (no browser cookies are read or shared). Submitting another account's code records an account-mismatch event, runs actual JEPA scoring, and evaluates the existing RO-TDM policy without forcing LOCKDOWN.</p></div></div>
+        <div class="summary-grid">
+          <article class="panel transfer-card">
+            <div class="card-kicker">STEP 1 &middot; GENERATE</div>
+            <h2>Issue verification code</h2>
+            <p class="muted">Bound strictly to your currently signed-in account, single-use, short-lived.</p>
+            <button id="issue-inspection-code-btn" class="button primary" type="button">Generate verification code</button>
+            <div id="inspection-code-box" class="code-display hidden">
+              <div class="code-display-label">SIMULATED SINGLE-USE CODE</div>
+              <div class="code-display-value"><code id="generated-inspection-code">—</code><button id="copy-inspection-code-btn" class="button ghost" type="button">Copy</button></div>
+              <div id="generated-inspection-meta" class="small muted"></div>
+            </div>
+            <div id="inspection-issue-message" class="form-message" role="status"></div>
+          </article>
+          <article class="panel transfer-card">
+            <div class="card-kicker">STEP 2 &middot; VERIFY</div>
+            <h2>Enter verification code</h2>
+            <p class="muted">Submit a code to test normal use, wrong-account mismatch, expiration, or replay.</p>
+            <form id="inspection-verify-form">
+              <label for="inspection-code-input">Verification code</label>
+              <input id="inspection-code-input" name="code" placeholder="INSP-XXXX-XXXX" autocomplete="off" required>
+              <button class="button primary full" type="submit">Verify code <span>&rarr;</span></button>
+            </form>
+            <div id="inspection-verify-message" class="form-message" role="status"></div>
+            <div id="inspection-verify-metrics" class="inspection-metrics hidden">
+              <div class="inline-stat"><span>Outcome</span><strong id="insp-outcome">—</strong></div>
+              <div class="inline-stat"><span>JEPA prediction loss</span><strong id="insp-jepa-loss">—</strong></div>
+              <div class="inline-stat"><span>JEPA anomaly score</span><strong id="insp-anomaly-score">—</strong></div>
+              <div class="inline-stat"><span>RO-TDM effective threat score</span><strong id="insp-threat-score">—</strong></div>
+              <div class="inline-stat"><span>RO-TDM assurance score</span><strong id="insp-assurance-score">—</strong></div>
+              <div class="inline-stat"><span>RO-TDM state / decision</span><strong id="insp-ro-tdm">—</strong></div>
+              <div class="inline-stat"><span>Event ID</span><strong id="insp-event-id">—</strong></div>
+              <div class="inline-stat"><span>Assessment ID</span><strong id="insp-assessment-id">—</strong></div>
+              <div class="inline-stat"><span>Model / checkpoint</span><strong id="insp-checkpoint">—</strong></div>
+              <p id="insp-reason" class="honesty-mini">—</p>
+              <button id="insp-relogin-btn" class="button secondary full hidden" type="button">Session revoked &mdash; Return to sign in</button>
+            </div>
+          </article>
+        </div>
+        <article class="panel section-card">
+          <div class="section-head"><div><div class="card-kicker">YOUR ISSUED CODES</div><h2>Recent inspection codes</h2><p class="muted">Scoped strictly to your signed-in account.</p></div></div>
+          <div id="inspection-codes-table" class="table-wrap"></div>
+        </article>
+      </section>
+
+      <section id="monitoring-panel" class="view-panel hidden">
+        <div class="test-banner"><span class="test-tag">RESEARCH DEMO</span><div><strong>Actual inference status and governance decisions</strong><p>Scores appear only after the trained checkpoints run on an account event window. JEPA prediction loss, JEPA anomaly score, RO-TDM effective threat score, and RO-TDM assurance score are shown separately. Manual controls and PDP outage simulations remain TEST MODE.</p></div></div>
+        <article class="panel section-card wide"><div class="section-head"><div><div class="card-kicker">MODEL / GOVERNANCE</div><h2>Recent actual model assessments</h2></div><span class="live-tag">NO SCORE ON FAILURE</span></div><p id="jepa-runtime-status" class="muted"></p><p class="honesty-mini">JEPA prediction loss and calibrated anomaly score come from the actual model evaluation; RO-TDM evaluates effective threat score and assurance score under its configured policy (risk threshold 0.45, lockdown threshold 0.95) without hardcoded overrides. Manual security-state controls below remain TEST MODE.</p><form id="assessment-form" class="compact-form"><label for="assessment-user">Run actual inference for account</label><select id="assessment-user" class="demo-user-select"><option value="alice_demo">alice_demo</option><option value="bob_demo">bob_demo</option></select><button class="button secondary" type="submit">Assess recent events</button><div id="assessment-message" class="form-message" role="status"></div></form><div id="monitor-assessments" class="table-wrap"></div></article>
+        <div class="monitor-grid"><article class="panel section-card wide"><div class="section-head"><div><div class="card-kicker">LIVE SOURCE IP ACTIVITY</div><h2>IP activity ratings</h2><p class="muted">Refreshes every 5 seconds while this view is open. Scores are the raw JEPA outputs linked to each IP’s account events.</p></div><span class="live-tag"><i></i> LIVE · 5 SEC</span></div><p class="honesty-mini">The trained model scores account event graphs. IP address is an attribution and grouping field; it is not itself a JEPA model feature. This view aggregates raw JEPA scores; account escalation requires the separate repeated-behavior gate.</p><div id="monitor-ip-activity" class="table-wrap"></div></article><article class="panel section-card wide"><div class="section-head"><div><div class="card-kicker">DEMO ACCOUNTS</div><h2>Account posture &amp; session status</h2></div><span class="live-tag"><i></i> LIVE SESSION DATA</span></div><div id="monitor-accounts" class="table-wrap"></div></article><article class="panel section-card wide"><div class="section-head"><div><div class="card-kicker">LIFECYCLE AUDIT</div><h2>Security-state transition history</h2></div><span class="live-tag">AUTOMATIC vs TEST MODE vs ADMIN</span></div><div id="monitor-transitions" class="table-wrap"></div></article><article class="panel section-card"><div class="section-head"><div><div class="card-kicker">CONTROL PLANE</div><h2>Manual TEST MODE controls</h2></div></div><form id="state-form" class="compact-form"><label for="state-user">Demo account</label><select id="state-user" class="demo-user-select"><option value="alice_demo">alice_demo</option><option value="bob_demo">bob_demo</option></select><label for="state-value">Security state (TEST MODE)</label><select id="state-value"><option>NOMINAL</option><option>ELEVATED</option><option>DEGRADED</option><option>ISLAND</option><option>LOCKDOWN</option></select><label for="state-reason">Reason (audit note)</label><input id="state-reason" maxlength="240" value="Manual research demonstration"><button class="button secondary full" type="submit">Apply TEST MODE state change</button><div id="state-message" class="form-message" role="status"></div></form><div class="divider"></div><form id="pdp-outage-form" class="compact-form"><div class="card-kicker">PDP ISOLATION (TEST MODE)</div><label for="pdp-user">Simulate PDP unreachable â†’ ISLAND</label><select id="pdp-user" class="demo-user-select"><option value="alice_demo">alice_demo</option><option value="bob_demo">bob_demo</option></select><button class="button secondary full" type="submit">Simulate PDP outage (ISLAND)</button><div id="pdp-message" class="form-message" role="status"></div></form><div class="divider"></div><form id="revoke-form" class="compact-form"><div class="card-kicker">SESSION MANAGEMENT</div><label for="revoke-user">Revoke user sessions</label><select id="revoke-user" class="demo-user-select"><option value="alice_demo">alice_demo</option><option value="bob_demo">bob_demo</option></select><button class="button danger full" type="submit">Revoke all sessions</button><div id="revoke-message" class="form-message" role="status"></div></form><div class="divider"></div><form id="recover-form" class="compact-form"><div class="card-kicker">ADMINISTRATOR RECOVERY APPROVAL</div><label for="recover-user">Account to recover</label><select id="recover-user" class="demo-user-select"><option value="alice_demo">alice_demo</option><option value="bob_demo">bob_demo</option></select><label for="recover-reason">Approval reason</label><input id="recover-reason" minlength="8" maxlength="240" value="Administrator approved recovery after review"><button class="button secondary full" type="submit">Approve LOCKDOWN recovery â†’ NOMINAL</button><button id="restore-nonlockdown-btn" class="button secondary full" type="button">Restore DEGRADED/ISLAND/ELEVATED â†’ NOMINAL</button><div id="recover-message" class="form-message" role="status"></div><p class="honesty-mini">Recovery never restores revoked sessions. The user must log in again and receive a new model assessment.</p></form></article><article class="panel section-card wide"><div class="section-head"><div><div class="card-kicker">EVENT STREAM</div><h2>Recent events</h2></div></div><div id="monitor-events" class="table-wrap"></div></article><article class="panel section-card wide"><div class="section-head"><div><div class="card-kicker">STATE AUDIT</div><h2>Recent security actions</h2></div></div><div id="monitor-actions" class="table-wrap"></div></article></div>
+      </section>
+      <footer class="page-footer"><span>SecureCredits Â· Stage 1 research demonstration</span><span>Actual inference is runtime-dependent; no score is shown when it fails</span></footer>
+    </section>
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

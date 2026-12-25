@@ -1,0 +1,149 @@
+{
+  "scale_name": "small",
+  "total_events": 595,
+  "total_normal": 479,
+  "total_suspicious": 116,
+  "class_imbalance_suspicious_ratio": 0.195,
+  "total_windows": 26,
+  "total_window_node_instances": 421,
+  "total_window_edge_instances": 595,
+  "entity_type_counts": {
+    "Process": 136,
+    "File": 70,
+    "Network": 56,
+    "Registry": 42,
+    "Memory": 28,
+    "Mutex": 39,
+    "Attribute": 27,
+    "System": 23
+  },
+  "relation_counts": {
+    "SPAWNS": 78,
+    "READS_FILE": 54,
+    "WRITES_FILE": 81,
+    "CONNECTS_TO": 89,
+    "QUERIES_REGISTRY": 47,
+    "SETS_REGISTRY": 19,
+    "ALLOCATES_MEMORY": 49,
+    "INJECTS_MEMORY": 13,
+    "CREATES_MUTEX": 78,
+    "CALLS_API": 75,
+    "SUPERVISES": 6,
+    "DELEGATES_TO": 6
+  },
+  "per_split_stats": {
+    "train": {
+      "num_runs": 4,
+      "num_windows": 18,
+      "events": 417,
+      "normal": 340,
+      "suspicious": 77,
+      "suspicious_ratio": 0.1847,
+      "window_node_instances": 296,
+      "window_edge_instances": 417
+    },
+    "val": {
+      "num_runs": 1,
+      "num_windows": 4,
+      "events": 89,
+      "normal": 67,
+      "suspicious": 22,
+      "suspicious_ratio": 0.2472,
+      "window_node_instances": 60,
+      "window_edge_instances": 89
+    },
+    "test": {
+      "num_runs": 1,
+      "num_windows": 4,
+      "events": 89,
+      "normal": 72,
+      "suspicious": 17,
+      "suspicious_ratio": 0.191,
+      "window_node_instances": 65,
+      "window_edge_instances": 89
+    }
+  },
+  "per_run_stats": {
+    "run_003": {
+      "split": "train",
+      "seed": 2329,
+      "events": 118,
+      "normal": 97,
+      "suspicious": 21,
+      "suspicious_ratio": 0.178,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_001": {
+      "split": "train",
+      "seed": 2127,
+      "events": 89,
+      "normal": 68,
+      "suspicious": 21,
+      "suspicious_ratio": 0.236,
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_005": {
+      "split": "train",
+      "seed": 2531,
+      "events": 110,
+      "normal": 94,
+      "suspicious": 16,
+      "suspicious_ratio": 0.1455,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_002": {
+      "split": "train",
+      "seed": 2228,
+      "events": 100,
+      "normal": 81,
+      "suspicious": 19,
+      "suspicious_ratio": 0.19,
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_004": {
+      "split": "val",
+      "seed": 2430,
+      "events": 89,
+      "normal": 67,
+      "suspicious": 22,
+      "suspicious_ratio": 0.2472,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_000": {
+      "split": "test",
+      "seed": 2026,
+      "events": 89,
+      "normal": 72,
+      "suspicious": 17,
+      "suspicious_ratio": 0.191,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "registry_persistence_tamper"
+    }
+  },
+  "empty_window_count": 0,
+  "sparse_window_count": 1,
+  "duplicate_event_rows": 0,
+  "near_duplicate_window_signature_groups": 0,
+  "entity_id_overlap_across_splits": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "run_overlap_across_splits": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "temporal_overlap_count": 0,
+  "non_finite_tensor_count": 0,
+  "schema_error_count": 0,
+  "schema_errors": [],
+  "unique_action_count": 18,
+  "unique_scenario_count": 6,
+  "leakage_free": true
+}

@@ -1,0 +1,7 @@
+# Optional inference dependencies for a supported Python 3.11 Linux/Colab runtime.
+# Install a compatible PyTorch build for that runtime separately first. This file
+# intentionally does not install, replace, or pin torch.
+torch-geometric==2.8.1
+numpy==2.4.6
+pandas==3.1.1
+networkx==3.6.1

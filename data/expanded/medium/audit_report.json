@@ -1,0 +1,237 @@
+{
+  "scale_name": "medium",
+  "total_events": 3087,
+  "total_normal": 2362,
+  "total_suspicious": 725,
+  "class_imbalance_suspicious_ratio": 0.2349,
+  "total_windows": 117,
+  "total_window_node_instances": 2090,
+  "total_window_edge_instances": 3087,
+  "entity_type_counts": {
+    "Process": 663,
+    "File": 344,
+    "Network": 258,
+    "Registry": 220,
+    "Memory": 164,
+    "Mutex": 183,
+    "Attribute": 154,
+    "System": 104
+  },
+  "relation_counts": {
+    "SPAWNS": 423,
+    "READS_FILE": 311,
+    "WRITES_FILE": 398,
+    "CONNECTS_TO": 402,
+    "QUERIES_REGISTRY": 289,
+    "SETS_REGISTRY": 97,
+    "ALLOCATES_MEMORY": 292,
+    "INJECTS_MEMORY": 90,
+    "CREATES_MUTEX": 374,
+    "CALLS_API": 411
+  },
+  "per_split_stats": {
+    "train": {
+      "num_runs": 9,
+      "num_windows": 72,
+      "events": 1876,
+      "normal": 1417,
+      "suspicious": 459,
+      "suspicious_ratio": 0.2447,
+      "window_node_instances": 1260,
+      "window_edge_instances": 1876
+    },
+    "val": {
+      "num_runs": 3,
+      "num_windows": 25,
+      "events": 671,
+      "normal": 542,
+      "suspicious": 129,
+      "suspicious_ratio": 0.1923,
+      "window_node_instances": 463,
+      "window_edge_instances": 671
+    },
+    "test": {
+      "num_runs": 3,
+      "num_windows": 20,
+      "events": 540,
+      "normal": 403,
+      "suspicious": 137,
+      "suspicious_ratio": 0.2537,
+      "window_node_instances": 367,
+      "window_edge_instances": 540
+    }
+  },
+  "per_run_stats": {
+    "run_011": {
+      "split": "train",
+      "seed": 3137,
+      "events": 245,
+      "normal": 175,
+      "suspicious": 70,
+      "suspicious_ratio": 0.2857,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_010": {
+      "split": "train",
+      "seed": 3036,
+      "events": 230,
+      "normal": 185,
+      "suspicious": 45,
+      "suspicious_ratio": 0.1957,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_001": {
+      "split": "train",
+      "seed": 2127,
+      "events": 165,
+      "normal": 126,
+      "suspicious": 39,
+      "suspicious_ratio": 0.2364,
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_014": {
+      "split": "train",
+      "seed": 3440,
+      "events": 247,
+      "normal": 176,
+      "suspicious": 71,
+      "suspicious_ratio": 0.2874,
+      "normal_scenario": "historian_backup_sync",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_002": {
+      "split": "train",
+      "seed": 2228,
+      "events": 186,
+      "normal": 150,
+      "suspicious": 36,
+      "suspicious_ratio": 0.1935,
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_005": {
+      "split": "train",
+      "seed": 2531,
+      "events": 242,
+      "normal": 190,
+      "suspicious": 52,
+      "suspicious_ratio": 0.2149,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_009": {
+      "split": "train",
+      "seed": 2935,
+      "events": 175,
+      "normal": 128,
+      "suspicious": 47,
+      "suspicious_ratio": 0.2686,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_012": {
+      "split": "train",
+      "seed": 3238,
+      "events": 205,
+      "normal": 159,
+      "suspicious": 46,
+      "suspicious_ratio": 0.2244,
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_006": {
+      "split": "train",
+      "seed": 2632,
+      "events": 181,
+      "normal": 128,
+      "suspicious": 53,
+      "suspicious_ratio": 0.2928,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_007": {
+      "split": "val",
+      "seed": 2733,
+      "events": 242,
+      "normal": 203,
+      "suspicious": 39,
+      "suspicious_ratio": 0.1612,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_013": {
+      "split": "val",
+      "seed": 3339,
+      "events": 206,
+      "normal": 156,
+      "suspicious": 50,
+      "suspicious_ratio": 0.2427,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_003": {
+      "split": "val",
+      "seed": 2329,
+      "events": 223,
+      "normal": 183,
+      "suspicious": 40,
+      "suspicious_ratio": 0.1794,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_004": {
+      "split": "test",
+      "seed": 2430,
+      "events": 164,
+      "normal": 122,
+      "suspicious": 42,
+      "suspicious_ratio": 0.2561,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_008": {
+      "split": "test",
+      "seed": 2834,
+      "events": 211,
+      "normal": 149,
+      "suspicious": 62,
+      "suspicious_ratio": 0.2938,
+      "normal_scenario": "historian_backup_sync",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_000": {
+      "split": "test",
+      "seed": 2026,
+      "events": 165,
+      "normal": 132,
+      "suspicious": 33,
+      "suspicious_ratio": 0.2,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "registry_persistence_tamper"
+    }
+  },
+  "empty_window_count": 0,
+  "sparse_window_count": 2,
+  "duplicate_event_rows": 0,
+  "near_duplicate_window_signature_groups": 0,
+  "entity_id_overlap_across_splits": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "run_overlap_across_splits": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "temporal_overlap_count": 0,
+  "non_finite_tensor_count": 0,
+  "schema_error_count": 0,
+  "schema_errors": [],
+  "unique_action_count": 16,
+  "unique_scenario_count": 7,
+  "leakage_free": true
+}

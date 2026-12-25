@@ -1,0 +1,387 @@
+{
+  "scale_name": "large",
+  "total_events": 9741,
+  "total_normal": 7739,
+  "total_suspicious": 2002,
+  "class_imbalance_suspicious_ratio": 0.2055,
+  "total_windows": 365,
+  "total_window_node_instances": 6652,
+  "total_window_edge_instances": 9741,
+  "entity_type_counts": {
+    "Process": 2076,
+    "File": 1123,
+    "Network": 783,
+    "Registry": 685,
+    "Memory": 540,
+    "Mutex": 604,
+    "Attribute": 491,
+    "System": 350
+  },
+  "relation_counts": {
+    "SPAWNS": 1238,
+    "READS_FILE": 1006,
+    "WRITES_FILE": 1229,
+    "CONNECTS_TO": 1209,
+    "QUERIES_REGISTRY": 955,
+    "SETS_REGISTRY": 296,
+    "ALLOCATES_MEMORY": 987,
+    "INJECTS_MEMORY": 292,
+    "CREATES_MUTEX": 1257,
+    "CALLS_API": 1272
+  },
+  "per_split_stats": {
+    "train": {
+      "num_runs": 18,
+      "num_windows": 219,
+      "events": 5851,
+      "normal": 4745,
+      "suspicious": 1106,
+      "suspicious_ratio": 0.189,
+      "window_node_instances": 3974,
+      "window_edge_instances": 5851
+    },
+    "val": {
+      "num_runs": 6,
+      "num_windows": 74,
+      "events": 1959,
+      "normal": 1502,
+      "suspicious": 457,
+      "suspicious_ratio": 0.2333,
+      "window_node_instances": 1364,
+      "window_edge_instances": 1959
+    },
+    "test": {
+      "num_runs": 6,
+      "num_windows": 72,
+      "events": 1931,
+      "normal": 1492,
+      "suspicious": 439,
+      "suspicious_ratio": 0.2273,
+      "window_node_instances": 1314,
+      "window_edge_instances": 1931
+    }
+  },
+  "per_run_stats": {
+    "run_022": {
+      "split": "train",
+      "seed": 4248,
+      "events": 350,
+      "normal": 289,
+      "suspicious": 61,
+      "suspicious_ratio": 0.1743,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_013": {
+      "split": "train",
+      "seed": 3339,
+      "events": 363,
+      "normal": 283,
+      "suspicious": 80,
+      "suspicious_ratio": 0.2204,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_014": {
+      "split": "train",
+      "seed": 3440,
+      "events": 286,
+      "normal": 248,
+      "suspicious": 38,
+      "suspicious_ratio": 0.1329,
+      "normal_scenario": "historian_backup_sync",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_002": {
+      "split": "train",
+      "seed": 2228,
+      "events": 322,
+      "normal": 269,
+      "suspicious": 53,
+      "suspicious_ratio": 0.1646,
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_023": {
+      "split": "train",
+      "seed": 4349,
+      "events": 386,
+      "normal": 308,
+      "suspicious": 78,
+      "suspicious_ratio": 0.2021,
+      "normal_scenario": "historian_backup_sync",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_000": {
+      "split": "train",
+      "seed": 2026,
+      "events": 280,
+      "normal": 232,
+      "suspicious": 48,
+      "suspicious_ratio": 0.1714,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_020": {
+      "split": "train",
+      "seed": 4046,
+      "events": 396,
+      "normal": 313,
+      "suspicious": 83,
+      "suspicious_ratio": 0.2096,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_005": {
+      "split": "train",
+      "seed": 2531,
+      "events": 364,
+      "normal": 320,
+      "suspicious": 44,
+      "suspicious_ratio": 0.1209,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_019": {
+      "split": "train",
+      "seed": 3945,
+      "events": 271,
+      "normal": 205,
+      "suspicious": 66,
+      "suspicious_ratio": 0.2435,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_011": {
+      "split": "train",
+      "seed": 3137,
+      "events": 294,
+      "normal": 247,
+      "suspicious": 47,
+      "suspicious_ratio": 0.1599,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_003": {
+      "split": "train",
+      "seed": 2329,
+      "events": 397,
+      "normal": 337,
+      "suspicious": 60,
+      "suspicious_ratio": 0.1511,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_008": {
+      "split": "train",
+      "seed": 2834,
+      "events": 372,
+      "normal": 270,
+      "suspicious": 102,
+      "suspicious_ratio": 0.2742,
+      "normal_scenario": "historian_backup_sync",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_018": {
+      "split": "train",
+      "seed": 3844,
+      "events": 363,
+      "normal": 310,
+      "suspicious": 53,
+      "suspicious_ratio": 0.146,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_007": {
+      "split": "train",
+      "seed": 2733,
+      "events": 272,
+      "normal": 224,
+      "suspicious": 48,
+      "suspicious_ratio": 0.1765,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_004": {
+      "split": "train",
+      "seed": 2430,
+      "events": 278,
+      "normal": 214,
+      "suspicious": 64,
+      "suspicious_ratio": 0.2302,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_021": {
+      "split": "train",
+      "seed": 4147,
+      "events": 279,
+      "normal": 244,
+      "suspicious": 35,
+      "suspicious_ratio": 0.1254,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "c2_exfiltration_beacon"
+    },
+    "run_029": {
+      "split": "train",
+      "seed": 4955,
+      "events": 253,
+      "normal": 193,
+      "suspicious": 60,
+      "suspicious_ratio": 0.2372,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "c2_exfiltration_beacon"
+    },
+    "run_010": {
+      "split": "train",
+      "seed": 3036,
+      "events": 325,
+      "normal": 239,
+      "suspicious": 86,
+      "suspicious_ratio": 0.2646,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_016": {
+      "split": "val",
+      "seed": 3642,
+      "events": 340,
+      "normal": 275,
+      "suspicious": 65,
+      "suspicious_ratio": 0.1912,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_026": {
+      "split": "val",
+      "seed": 4652,
+      "events": 312,
+      "normal": 229,
+      "suspicious": 83,
+      "suspicious_ratio": 0.266,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "c2_exfiltration_beacon"
+    },
+    "run_012": {
+      "split": "val",
+      "seed": 3238,
+      "events": 361,
+      "normal": 289,
+      "suspicious": 72,
+      "suspicious_ratio": 0.1994,
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_015": {
+      "split": "val",
+      "seed": 3541,
+      "events": 313,
+      "normal": 238,
+      "suspicious": 75,
+      "suspicious_ratio": 0.2396,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_028": {
+      "split": "val",
+      "seed": 4854,
+      "events": 321,
+      "normal": 243,
+      "suspicious": 78,
+      "suspicious_ratio": 0.243,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "c2_exfiltration_beacon"
+    },
+    "run_006": {
+      "split": "val",
+      "seed": 2632,
+      "events": 312,
+      "normal": 228,
+      "suspicious": 84,
+      "suspicious_ratio": 0.2692,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_025": {
+      "split": "test",
+      "seed": 4551,
+      "events": 298,
+      "normal": 232,
+      "suspicious": 66,
+      "suspicious_ratio": 0.2215,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "c2_exfiltration_beacon"
+    },
+    "run_024": {
+      "split": "test",
+      "seed": 4450,
+      "events": 349,
+      "normal": 253,
+      "suspicious": 96,
+      "suspicious_ratio": 0.2751,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_009": {
+      "split": "test",
+      "seed": 2935,
+      "events": 300,
+      "normal": 226,
+      "suspicious": 74,
+      "suspicious_ratio": 0.2467,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_027": {
+      "split": "test",
+      "seed": 4753,
+      "events": 322,
+      "normal": 242,
+      "suspicious": 80,
+      "suspicious_ratio": 0.2484,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_017": {
+      "split": "test",
+      "seed": 3743,
+      "events": 381,
+      "normal": 317,
+      "suspicious": 64,
+      "suspicious_ratio": 0.168,
+      "normal_scenario": "historian_backup_sync",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_001": {
+      "split": "test",
+      "seed": 2127,
+      "events": 281,
+      "normal": 222,
+      "suspicious": 59,
+      "suspicious_ratio": 0.21,
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "lolbin_script_execution"
+    }
+  },
+  "empty_window_count": 0,
+  "sparse_window_count": 0,
+  "duplicate_event_rows": 0,
+  "near_duplicate_window_signature_groups": 0,
+  "entity_id_overlap_across_splits": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "run_overlap_across_splits": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "temporal_overlap_count": 0,
+  "non_finite_tensor_count": 0,
+  "schema_error_count": 0,
+  "schema_errors": [],
+  "unique_action_count": 16,
+  "unique_scenario_count": 8,
+  "leakage_free": true
+}

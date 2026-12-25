@@ -1,0 +1,4 @@
+# Convenience aggregate for an approved Linux runtime. Install a compatible
+# torch build separately first; this file never changes or replaces PyTorch.
+-r requirements.txt
+-r requirements-jepa.txt

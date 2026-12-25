@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "enumerated_cases": 3240,
+  "pdp_outage_cases": 1620,
+  "risk_monotonicity_states": [
+    "NOMINAL",
+    "NOMINAL",
+    "NOMINAL",
+    "ELEVATED",
+    "ELEVATED",
+    "DEGRADED",
+    "DEGRADED",
+    "LOCKDOWN",
+    "LOCKDOWN"
+  ],
+  "offline_convergence_max_evaluations": 1,
+  "properties": [
+    "state always remains in the five-state domain",
+    "PDP outage never improves trust state",
+    "PDP outage enters Island or Lockdown in one evaluation",
+    "invalid cached policy forces Lockdown",
+    "non-safety requests are denied while offline",
+    "increasing risk does not improve state"
+  ],
+  "scope": "finite exhaustive exploration over enumerated state and score classes; not a theorem-prover or deployment proof"
+}

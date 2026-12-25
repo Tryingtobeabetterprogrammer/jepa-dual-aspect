@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "process_creation": 17.850585480509558,
+    "file_access": 15.382904589271888,
+    "network_connection": 19.18179267713728,
+    "registry_operation": 6.279362751838965,
+    "memory_activity": 12.156714378832817,
+    "mutex_operation": 11.325277028031927,
+    "system_interaction": 14.716065806351589
+  },
+  "epsilon_spent": 1.0,
+  "epsilon_for_release": 1.0,
+  "noise_mechanism": "independent Laplace; L1 sensitivity=1 under add/remove one event",
+  "dataset_kind": "synthetic behavior event summary",
+  "raw_event_count_disclosed": false
+}

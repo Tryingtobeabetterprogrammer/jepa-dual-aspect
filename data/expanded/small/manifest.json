@@ -1,0 +1,96 @@
+{
+  "scale_name": "small",
+  "base_seed": 2026,
+  "window_seconds": 180,
+  "num_runs": 6,
+  "split_run_counts": {
+    "train": 4,
+    "val": 1,
+    "test": 1
+  },
+  "split_window_counts": {
+    "train": 18,
+    "val": 4,
+    "test": 4
+  },
+  "runs": [
+    {
+      "run_id": "run_003",
+      "run_seed": 2329,
+      "split": "train",
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "lolbin_script_execution",
+      "num_events": 116,
+      "num_normal": 95,
+      "num_suspicious": 21,
+      "num_windows": 5,
+      "start_time": "2026-11-04 08:18:09",
+      "end_time": "2026-11-04 08:30:46"
+    },
+    {
+      "run_id": "run_001",
+      "run_seed": 2127,
+      "split": "train",
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "lolbin_script_execution",
+      "num_events": 87,
+      "num_normal": 66,
+      "num_suspicious": 21,
+      "num_windows": 4,
+      "start_time": "2026-11-02 08:18:10",
+      "end_time": "2026-11-02 08:27:25"
+    },
+    {
+      "run_id": "run_005",
+      "run_seed": 2531,
+      "split": "train",
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "memory_injection_pivot",
+      "num_events": 108,
+      "num_normal": 92,
+      "num_suspicious": 16,
+      "num_windows": 5,
+      "start_time": "2026-11-06 08:23:12",
+      "end_time": "2026-11-06 08:35:16"
+    },
+    {
+      "run_id": "run_002",
+      "run_seed": 2228,
+      "split": "train",
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "memory_injection_pivot",
+      "num_events": 98,
+      "num_normal": 79,
+      "num_suspicious": 19,
+      "num_windows": 4,
+      "start_time": "2026-11-03 08:26:11",
+      "end_time": "2026-11-03 08:36:32"
+    },
+    {
+      "run_id": "run_004",
+      "run_seed": 2430,
+      "split": "val",
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "memory_injection_pivot",
+      "num_events": 87,
+      "num_normal": 65,
+      "num_suspicious": 22,
+      "num_windows": 4,
+      "start_time": "2026-11-05 08:28:07",
+      "end_time": "2026-11-05 08:38:12"
+    },
+    {
+      "run_id": "run_000",
+      "run_seed": 2026,
+      "split": "test",
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "registry_persistence_tamper",
+      "num_events": 87,
+      "num_normal": 70,
+      "num_suspicious": 17,
+      "num_windows": 4,
+      "start_time": "2026-11-01 08:02:08",
+      "end_time": "2026-11-01 08:11:54"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.4550155699253082,
+    "val_loss": 0.3992427885532379,
+    "train_valid_samples": 1,
+    "train_skipped_samples": 0,
+    "val_valid_samples": 1,
+    "val_skipped_samples": 0,
+    "learning_rate": 0.001,
+    "epoch_duration_sec": 0.2912,
+    "grad_norm": 1.1070668697357178,
+    "device": "cpu",
+    "gpu_memory_allocated_mb": null,
+    "gpu_memory_max_allocated_mb": null
+  }
+]

@@ -1,0 +1,239 @@
+{
+  "scale_name": "medium",
+  "total_events": 3117,
+  "total_normal": 2392,
+  "total_suspicious": 725,
+  "class_imbalance_suspicious_ratio": 0.2326,
+  "total_windows": 117,
+  "total_window_node_instances": 2095,
+  "total_window_edge_instances": 3117,
+  "entity_type_counts": {
+    "Process": 668,
+    "File": 344,
+    "Network": 258,
+    "Registry": 220,
+    "Memory": 164,
+    "Mutex": 183,
+    "Attribute": 154,
+    "System": 104
+  },
+  "relation_counts": {
+    "SPAWNS": 423,
+    "READS_FILE": 311,
+    "WRITES_FILE": 398,
+    "CONNECTS_TO": 402,
+    "QUERIES_REGISTRY": 289,
+    "SETS_REGISTRY": 97,
+    "ALLOCATES_MEMORY": 292,
+    "INJECTS_MEMORY": 90,
+    "CREATES_MUTEX": 374,
+    "CALLS_API": 411,
+    "SUPERVISES": 15,
+    "DELEGATES_TO": 15
+  },
+  "per_split_stats": {
+    "train": {
+      "num_runs": 9,
+      "num_windows": 72,
+      "events": 1894,
+      "normal": 1435,
+      "suspicious": 459,
+      "suspicious_ratio": 0.2423,
+      "window_node_instances": 1264,
+      "window_edge_instances": 1894
+    },
+    "val": {
+      "num_runs": 3,
+      "num_windows": 25,
+      "events": 677,
+      "normal": 548,
+      "suspicious": 129,
+      "suspicious_ratio": 0.1905,
+      "window_node_instances": 463,
+      "window_edge_instances": 677
+    },
+    "test": {
+      "num_runs": 3,
+      "num_windows": 20,
+      "events": 546,
+      "normal": 409,
+      "suspicious": 137,
+      "suspicious_ratio": 0.2509,
+      "window_node_instances": 368,
+      "window_edge_instances": 546
+    }
+  },
+  "per_run_stats": {
+    "run_011": {
+      "split": "train",
+      "seed": 3137,
+      "events": 247,
+      "normal": 177,
+      "suspicious": 70,
+      "suspicious_ratio": 0.2834,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_010": {
+      "split": "train",
+      "seed": 3036,
+      "events": 232,
+      "normal": 187,
+      "suspicious": 45,
+      "suspicious_ratio": 0.194,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_001": {
+      "split": "train",
+      "seed": 2127,
+      "events": 167,
+      "normal": 128,
+      "suspicious": 39,
+      "suspicious_ratio": 0.2335,
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_014": {
+      "split": "train",
+      "seed": 3440,
+      "events": 249,
+      "normal": 178,
+      "suspicious": 71,
+      "suspicious_ratio": 0.2851,
+      "normal_scenario": "historian_backup_sync",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_002": {
+      "split": "train",
+      "seed": 2228,
+      "events": 188,
+      "normal": 152,
+      "suspicious": 36,
+      "suspicious_ratio": 0.1915,
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_005": {
+      "split": "train",
+      "seed": 2531,
+      "events": 244,
+      "normal": 192,
+      "suspicious": 52,
+      "suspicious_ratio": 0.2131,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_009": {
+      "split": "train",
+      "seed": 2935,
+      "events": 177,
+      "normal": 130,
+      "suspicious": 47,
+      "suspicious_ratio": 0.2655,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_012": {
+      "split": "train",
+      "seed": 3238,
+      "events": 207,
+      "normal": 161,
+      "suspicious": 46,
+      "suspicious_ratio": 0.2222,
+      "normal_scenario": "cobot_maintenance_diag",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_006": {
+      "split": "train",
+      "seed": 2632,
+      "events": 183,
+      "normal": 130,
+      "suspicious": 53,
+      "suspicious_ratio": 0.2896,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_007": {
+      "split": "val",
+      "seed": 2733,
+      "events": 244,
+      "normal": 205,
+      "suspicious": 39,
+      "suspicious_ratio": 0.1598,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_013": {
+      "split": "val",
+      "seed": 3339,
+      "events": 208,
+      "normal": 158,
+      "suspicious": 50,
+      "suspicious_ratio": 0.2404,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_003": {
+      "split": "val",
+      "seed": 2329,
+      "events": 225,
+      "normal": 185,
+      "suspicious": 40,
+      "suspicious_ratio": 0.1778,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "lolbin_script_execution"
+    },
+    "run_004": {
+      "split": "test",
+      "seed": 2430,
+      "events": 166,
+      "normal": 124,
+      "suspicious": 42,
+      "suspicious_ratio": 0.253,
+      "normal_scenario": "scada_telemetry_poll",
+      "suspicious_scenario": "memory_injection_pivot"
+    },
+    "run_008": {
+      "split": "test",
+      "seed": 2834,
+      "events": 213,
+      "normal": 151,
+      "suspicious": 62,
+      "suspicious_ratio": 0.2911,
+      "normal_scenario": "historian_backup_sync",
+      "suspicious_scenario": "registry_persistence_tamper"
+    },
+    "run_000": {
+      "split": "test",
+      "seed": 2026,
+      "events": 167,
+      "normal": 134,
+      "suspicious": 33,
+      "suspicious_ratio": 0.1976,
+      "normal_scenario": "hmi_operator_shift",
+      "suspicious_scenario": "registry_persistence_tamper"
+    }
+  },
+  "empty_window_count": 0,
+  "sparse_window_count": 2,
+  "duplicate_event_rows": 0,
+  "near_duplicate_window_signature_groups": 0,
+  "entity_id_overlap_across_splits": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "run_overlap_across_splits": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "temporal_overlap_count": 0,
+  "non_finite_tensor_count": 0,
+  "schema_error_count": 0,
+  "schema_errors": [],
+  "unique_action_count": 18,
+  "unique_scenario_count": 7,
+  "leakage_free": true
+}
